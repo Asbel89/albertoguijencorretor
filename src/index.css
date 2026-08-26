@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0B1D33;
+  --color-navy-light: #132E4D;
+  --color-gold: #C5A880;
+  --color-gold-dark: #A88B62;
+  --color-sand: #F8F5F0;
+  --color-ink: #0F1A2A;
+}
+
+* { scroll-behavior: smooth; }
+body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: #F8F5F0; color: #0F1A2A; }
